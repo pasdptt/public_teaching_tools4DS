@@ -61,3 +61,38 @@ Terms marked **TQF3** are taken verbatim from the approved course description. A
 | Reservoir sampling | การสุ่มตัวอย่างแบบอ่างเก็บ |
 | Sketch (data summary) | โครงสร้างสรุปข้อมูลแบบย่อ |
 | Out-of-core processing | การประมวลผลข้อมูลที่ใหญ่เกินหน่วยความจำ |
+
+## Terms from modules m02–m08 (proposed 1 Dec 2026, for lecturer review)
+
+Added for the terms the built modules assess. Where Thai usage varies or a term is usually kept in English, the English term is given in brackets.
+
+| English | ไทย (proposed) | Module |
+|---|---|---|
+| Confidence interval; Wilson interval | ช่วงความเชื่อมั่น; ช่วงความเชื่อมั่นแบบวิลสัน | m02 |
+| Stratified / grouped cross-validation | การตรวจสอบไขว้แบบแบ่งชั้น / แบบแบ่งตามกลุ่ม | m02 |
+| Pipeline (fitted steps inside validation) | ไปป์ไลน์ (ลำดับขั้นตอนที่ปรับค่าภายในการตรวจสอบ) | m02 |
+| Oversampling (SMOTE) | การสุ่มเพิ่มตัวอย่างกลุ่มน้อย (SMOTE) | m02 |
+| Permutation importance | ความสำคัญของตัวแปรโดยการสลับค่า | m03 |
+| Selection stability | ความเสถียรของการคัดเลือกคุณลักษณะ | m03 |
+| Generalised eigenproblem | ปัญหาค่าเฉพาะแบบวางนัยทั่วไป | m05 |
+| Statistical independence | ความเป็นอิสระทางสถิติ | m05 |
+| Whitening | การทำให้ข้อมูลไม่มีสหสัมพันธ์และมีความแปรปรวนหนึ่ง (whitening) | m05 |
+| Kurtosis; non-Gaussianity | ความโด่ง; ความไม่เป็นการแจกแจงปกติ | m05 |
+| Manifold | แมนิโฟลด์ (manifold) | m06 |
+| Trustworthiness (of an embedding) | ความน่าเชื่อถือของการฉายข้อมูล (trustworthiness) | m06 |
+| Autoencoder; reconstruction error | ตัวเข้ารหัสอัตโนมัติ (autoencoder); ความคลาดเคลื่อนในการสร้างข้อมูลคืน | m06 |
+| Embedding (pretrained) | เวกเตอร์ฝังตัว (embedding) | m06 |
+| Adjacency matrix | เมทริกซ์ประชิด | m07 |
+| In-degree; out-degree | ระดับขั้นเข้า; ระดับขั้นออก | m07 |
+| Null model; configuration model | ตัวแบบเปรียบเทียบ (null model); ตัวแบบคงลำดับขั้น (configuration model) | m07 |
+| Modularity | ค่ามอดุลาริตี (modularity) | m07 |
+| Link prediction | การพยากรณ์การเชื่อมโยง | m07 |
+| Bandwidth (smoothing parameter) | แบนด์วิดท์ (พารามิเตอร์การปรับเรียบ) | m08 |
+| Kernel smoother; LOESS | ตัวปรับเรียบแบบเคอร์เนล; การถดถอยเฉพาะที่ (LOESS) | m08 |
+| Trailing / centred moving average | ค่าเฉลี่ยเคลื่อนที่แบบย้อนหลัง / แบบกึ่งกลาง | m08 |
+| Rolling-origin evaluation | การประเมินแบบเลื่อนจุดเริ่มพยากรณ์ | m08 |
+| Random walk | การเดินสุ่ม | m08 |
+| Autocorrelation; seasonality | สหสัมพันธ์ในตัว; ความเป็นฤดูกาล | m08 |
+| MAE; RMSE; MASE | ค่าเฉลี่ยความคลาดเคลื่อนสัมบูรณ์; รากของค่าเฉลี่ยความคลาดเคลื่อนกำลังสอง; MASE | m08 |
+| Temporal leakage | การรั่วไหลของข้อมูลเชิงเวลา | m08 |
+| Peer assessment | การประเมินโดยเพื่อนร่วมทีม | project |
