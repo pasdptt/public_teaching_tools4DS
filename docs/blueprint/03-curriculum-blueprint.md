@@ -319,7 +319,7 @@ A module is done when all of the following hold:
 | B07 | P1 — done 24 Nov 2026 (module m01, week 1) | W1–2 workflow and refresher modules (Python + DuckDB SQL) | SQL delivered (C3); sentinel lab (M15) | B02, B03 |
 | B08 | P1 — done 25 Nov 2026 (module m03) | W4 selection vs extraction | M12 and M13 fixed; permutation importance on held-out data | B06 |
 | B09 | P1 — done 25 Nov 2026 (module m05, graded lab G3) | W7 LDA and ICA | Ground-truth source separation; Gaussian failure case; LDA inside the pipeline (fixes M8, M10, E1) | B04 |
-| B10 | P1 | Midterm item bank (private) and marking keys | 3 or more variants per item type; keys verified by a second marker | B04, B06, B09 |
+| B10 | **P1 — drafted 2 Dec 2026** (private; awaiting the second-marker check and the lecturer's review of the Thai instructions) | Midterm item bank (private) and marking keys | 3 or more variants per item type; keys verified by a second marker | B04, B06, B09 |
 | B11 | P2 — done 25 Nov 2026 (module m06, except the Thai-text segment, which waits for B20) | W8 nonlinear and learned representations (bounded) | M9 and M11 fixed; trustworthiness metric; time-capped CPU autoencoder | B04 |
 | B12 | P2 — done 25 Nov 2026 (module m07, graded lab G4) | W9–10 network analysis (with revised graph notes) | Directed weighted graph; null-model comparison; edge-split link prediction (fixes M19, M20, S6, E9) | B03 |
 | B13 | P2 — done 25 Nov 2026 (module m08, graded lab G5) | W11–12 smoothing, aggregation and temporal evaluation | Sentinel handling; LOESS and bandwidth selection; rolling-origin CV vs naive (fixes M14–M18, E8) | B03 |
