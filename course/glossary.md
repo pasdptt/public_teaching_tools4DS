@@ -2,7 +2,7 @@
 
 **Teaching language (decided 9 Nov 2026):** lectures are delivered in Thai; slides, notebooks and technical terms are in English; examination papers are bilingual.
 
-Terms marked **TQF3** are taken verbatim from the approved course description. All other Thai renderings are **proposals for lecturer confirmation**. English terms are used in code, notebooks and examination answers.
+Terms marked **TQF3** are taken verbatim from the approved course description. All other Thai renderings were proposed by the course team and **confirmed by the lecturer on 2 Dec 2026**. English terms are used in code, notebooks and examination answers.
 
 ## Course scope (TQF3 wording)
 
@@ -18,9 +18,9 @@ Terms marked **TQF3** are taken verbatim from the approved course description. A
 | Streaming algorithm | สตรีมมิ่งอัลกอริทึม | TQF3 |
 | Large data sets | ชุดข้อมูลขนาดใหญ่ | TQF3 |
 
-## Statistics and linear algebra (proposed)
+## Statistics and linear algebra
 
-| English | ไทย (proposed) |
+| English | ไทย |
 |---|---|
 | Mean (arithmetic / geometric / harmonic) | ค่าเฉลี่ย (เลขคณิต / เรขาคณิต / ฮาร์มอนิก) |
 | Variance; covariance | ความแปรปรวน; ความแปรปรวนร่วม |
@@ -34,9 +34,9 @@ Terms marked **TQF3** are taken verbatim from the approved course description. A
 | Missing value; sentinel code | ค่าสูญหาย; รหัสแทนค่าสูญหาย |
 | Outlier | ค่าผิดปกติ |
 
-## Modelling and evaluation (proposed)
+## Modelling and evaluation
 
-| English | ไทย (proposed) |
+| English | ไทย |
 |---|---|
 | Feature selection | การคัดเลือกคุณลักษณะ |
 | Linear discriminant analysis (LDA) | การวิเคราะห์การจำแนกเชิงเส้น |
@@ -47,9 +47,9 @@ Terms marked **TQF3** are taken verbatim from the approved course description. A
 | Class imbalance | ความไม่สมดุลของกลุ่ม |
 | Reproducibility | ความสามารถในการทำซ้ำได้ |
 
-## Networks, time series, computing (proposed)
+## Networks, time series, computing
 
-| English | ไทย (proposed) |
+| English | ไทย |
 |---|---|
 | Graph; node (vertex); edge | กราฟ; จุดยอด; เส้นเชื่อม |
 | Directed / weighted graph | กราฟมีทิศทาง / กราฟถ่วงน้ำหนัก |
@@ -62,11 +62,11 @@ Terms marked **TQF3** are taken verbatim from the approved course description. A
 | Sketch (data summary) | โครงสร้างสรุปข้อมูลแบบย่อ |
 | Out-of-core processing | การประมวลผลข้อมูลที่ใหญ่เกินหน่วยความจำ |
 
-## Terms from modules m02–m08 (proposed 1 Dec 2026, for lecturer review)
+## Terms from modules m02–m08
 
 Added for the terms the built modules assess. Where Thai usage varies or a term is usually kept in English, the English term is given in brackets.
 
-| English | ไทย (proposed) | Module |
+| English | ไทย | Module |
 |---|---|---|
 | Confidence interval; Wilson interval | ช่วงความเชื่อมั่น; ช่วงความเชื่อมั่นแบบวิลสัน | m02 |
 | Stratified / grouped cross-validation | การตรวจสอบไขว้แบบแบ่งชั้น / แบบแบ่งตามกลุ่ม | m02 |
