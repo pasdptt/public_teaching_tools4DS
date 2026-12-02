@@ -26,7 +26,7 @@ The weights are unchanged from the TQF3: **practical work 20%, project 25%, midt
 ## Project (25%)
 
 * **Teams:** 5–6 students, with **at most 20 teams**.
-* **Individual marks:** the team mark is multiplied by a **peer-assessment factor between 0.8 and 1.1**, collected anonymously at M3 and M4. The lecturer may override it.
+* **Individual marks:** the team mark is multiplied by a **peer-assessment factor between 0.8 and 1.1**, collected anonymously at M3 and M4. The lecturer may override it. Form and computation: [peer-assessment.md](peer-assessment.md).
 
 | Milestone | Teaching week | Weight | Deliverable |
 |---|---|---|---|

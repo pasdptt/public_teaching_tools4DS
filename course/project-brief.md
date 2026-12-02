@@ -33,15 +33,17 @@ Each team names, in M1, one person responsible for each role. Roles rotate at le
 
 | Milestone | Teaching week | Weight | Deliverable | Must include |
 |---|---|---|---|---|
-| **M1** Proposal | 3 | 2% | One page (PDF or Markdown) | Question; dataset with licence and citation; unit of analysis; intended methods; team roles; one sentence on what would count as "the method helped" |
+| **M1** Proposal | 3 | 2% | One page (PDF or Markdown) | Question; dataset with licence and citation; unit of analysis; intended methods; team members numbered 1, 2, … (these numbers are used in the [peer-assessment form](peer-assessment.md)) and their roles; one sentence on what would count as "the method helped" |
 | **M2** Data audit and baseline | 6 | 5% | Colab notebook | Missing values and sentinels; duplicates; leakage risks (time, groups, graph); baseline with a valid protocol and uncertainty; restart-and-run-all clean |
 | **M3** Method comparison | 10 | 6% | Colab notebook | Required methods (above) compared against the baseline; every fitted step inside validation; at least one failure analysis; anonymous peer-assessment form |
 | **M4** Final repository and report | end of 12 | 8% | Repository (or zipped folder) plus a report of 8 pages or fewer | The layout below; README rerun instructions; AI-use appendix; anonymous peer-assessment form |
 | **M5** Presentation and Q&A | adjustment week A2 | 4% | 8-minute live talk + 6-minute Q&A | The examiner picks **two members at random**; each explains a cell of the team's code that the examiner chooses |
 
+**Submitting a milestone:** one member uploads the team's file to the milestone's assignment in **Microsoft Teams** (decision D23).
+
 ## Individual marks
 
-* **Project mark** = team mark × peer-assessment factor (between 0.8 and 1.1, from the anonymous forms at M3 and M4; the lecturer may override it).
+* **Project mark** = team mark × peer-assessment factor (between 0.8 and 1.1, from the anonymous forms at M3 and M4; the lecturer may override it). The form, the criteria and the computation are in [peer-assessment.md](peer-assessment.md).
 * The **final examination** contains a 4-point individual reflection question about your own project.
 
 ## Required repository layout for M4
