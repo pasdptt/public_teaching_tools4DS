@@ -48,8 +48,8 @@ See the [schedule](schedule.md).
 |---|---|---|
 | Practical work | 20% | Six graded labs (G1–G6), all count, 3⅓% each; code auto-checked, short written answers marked; other labs are practice |
 | Project | 25% | Teams of 5–6 (at most 20 teams); milestones M1–M5; peer-assessment factor 0.8–1.1; live presentation with random-member Q&A |
-| Midterm examination | 20% | In person, paper, closed book with one A4 double-sided sheet; covers teaching weeks 1–6 |
-| Final examination | 35% | In person, paper; cumulative; includes a 4-point individual project-reflection item |
+| Midterm examination | 20% | In person, paper, closed book with one A4 double-sided sheet and a calculator; covers teaching weeks 1–6 at most |
+| Final examination | 35% | In person, paper, with one A4 sheet and a calculator; cumulative; includes a 4-point individual project-reflection item |
 
 Details: [assessment](assessment.md) · [rubrics](rubrics.md) · [project brief](project-brief.md).
 

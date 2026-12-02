@@ -128,8 +128,8 @@ Every week has 2 h of lecture, a 3 h lab and 5 h of independent work. The midter
 |---|---|---|---|
 | Practical work | 20% | 13 graded labs (L2–L14), best **10** count at 2% each; L1 is a pass/fail prerequisite | 2–6 |
 | Project | 25% | Teams of 2–3 (Q-A3); five milestones (§7.3) | 2, 3, 7 (+ one of 4/5/6) |
-| Midterm | 20% | **In person**, 2 h, closed book with one A4 double-sided sheet (current practice); covers W1–W7 | 1, 2, 3 |
-| Final | 35% | **In person**, 3 h, closed book with one A4 double-sided sheet; cumulative, about 30% pre-midterm and 70% post-midterm (current practice) | 1–7 |
+| Midterm | 20% | **In person**, 2 h, closed book with one A4 double-sided sheet (current practice) and a calculator; covers teaching weeks 1–6 at most (decided 2 Dec 2026) | 1, 2, 3 |
+| Final | 35% | **In person**, 3 h, closed book with one A4 double-sided sheet and a calculator; cumulative, about 30% pre-midterm and 70% post-midterm (current practice) | 1–7 |
 
 **No bonus points [R].** A2 found that a bonus could take the paper to 42 of 35 points.
 
