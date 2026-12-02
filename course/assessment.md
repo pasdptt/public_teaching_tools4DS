@@ -40,9 +40,9 @@ Full requirements: [project brief](project-brief.md).
 
 ## Examinations
 
-Both examinations are **in person, on paper**: closed book, with one A4 sheet of notes (both sides). No AI tools or internet. Papers are **bilingual**: Thai instructions with English technical terms. There are **no bonus points**, and papers are written fresh each term from a private item bank.
+Both examinations are **in person, on paper**: closed book, with one A4 sheet of notes (both sides) and a calculator. No AI tools or internet. Papers are **bilingual**: Thai instructions with English technical terms. There are **no bonus points**, and papers are written fresh each term from a private item bank.
 
-### Midterm (20 points = 20%; covers teaching weeks 1–6, may be adjusted)
+### Midterm (20 points = 20%; covers teaching weeks 1–6 at most)
 
 | Item | Type | CLO | Points |
 |---|---|---|---|
