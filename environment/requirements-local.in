@@ -10,6 +10,8 @@ imbalanced-learn
 networkx
 statsmodels
 rdata  # reads the nycflights13 .rda files (tsds dependency)
+numba  # module m09: JIT compilation
+pyarrow  # module m09: Parquet files
 pyyaml
 ipykernel
 nbclient

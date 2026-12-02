@@ -21,7 +21,7 @@
 | 8 | Wed 20 Jan | [m07-networks](../modules/m07-networks/) | Network analysis I | [Lab 7A](../modules/m07-networks/lab/lab7a_graphs_paths.ipynb) | practice | — | **Built** |
 | 9 | Wed 27 Jan | [m07-networks](../modules/m07-networks/) | Network analysis II | [Lab 7B](../modules/m07-networks/lab/lab7b_centrality_communities.ipynb) | **G4** | — | **Built** |
 | 10 | Wed 3 Feb | [m08-smoothing-temporal](../modules/m08-smoothing-temporal/) | Smoothing, aggregation and temporal evaluation | [Lab 8](../modules/m08-smoothing-temporal/lab/lab8_smoothing_temporal.ipynb) | **G5** (AI-audit task) | **M3** method comparison | **Built** |
-| 11 | Wed 10 Feb | [m09-hpc-laptop](../modules/m09-hpc-laptop/) | High-performance computing on a laptop | Lab 9 | practice | — | Planned |
+| 11 | Wed 10 Feb | [m09-hpc-laptop](../modules/m09-hpc-laptop/) | High-performance computing on a laptop | [Lab 9](../modules/m09-hpc-laptop/lab/lab9_hpc_laptop.ipynb) | practice | — | **Built** |
 | 12 | Wed 17 Feb | [m10-streaming](../modules/m10-streaming/) | Streaming algorithms | Lab 10 | **G6** | **M4** report and repository (end of week) | Planned |
 | A1 | Wed 24 Feb | — | Adjustment: holiday or catch-up (place where the calendar needs it) | — | — | — | — |
 | A2 | Wed 3 Mar | [m11-project-presentations](../modules/m11-project-presentations/) | **Project presentations**: up to 20 teams × 15 min | — | — | **M5** presentation and Q&A | Planned |

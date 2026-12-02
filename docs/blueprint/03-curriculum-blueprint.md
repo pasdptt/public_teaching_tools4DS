@@ -323,14 +323,14 @@ A module is done when all of the following hold:
 | B11 | P2 — done 25 Nov 2026 (module m06, except the Thai-text segment, which waits for B20) | W8 nonlinear and learned representations (bounded) | M9 and M11 fixed; trustworthiness metric; time-capped CPU autoencoder | B04 |
 | B12 | P2 — done 25 Nov 2026 (module m07, graded lab G4) | W9–10 network analysis (with revised graph notes) | Directed weighted graph; null-model comparison; edge-split link prediction (fixes M19, M20, S6, E9) | B03 |
 | B13 | P2 — done 25 Nov 2026 (module m08, graded lab G5) | W11–12 smoothing, aggregation and temporal evaluation | Sentinel handling; LOESS and bandwidth selection; rolling-origin CV vs naive (fixes M14–M18, E8) | B03 |
-| B14 | P2 | W13 HPC on a laptop | Benchmarks report time *and* memory; randomised SVD error vs time; runs within the free Colab memory limit | B02 |
+| B14 | P2 — done 2 Dec 2026 (module m09, practice Lab 9) | W13 HPC on a laptop | Benchmarks report time *and* memory; randomised SVD error vs time; runs within the free Colab memory limit | B02 |
 | B15 | P2 | W14 streaming algorithms | Sketch errors compared with exact answers across memory budgets; the Welford stability demonstration | B13 |
 | B16 | P2 | Final examination item bank (private) | Follows the §7.2 blueprint; no item reused verbatim from 2/2563–2/2564 | B10–B15 |
 | B17 | P3 | Optional appendix: UMAP (Spark removed by decision D16) | Clearly marked optional; not assessed | B14 |
 | B19 | **P1 — G1–G5 done 25 Nov 2026** (G6 needs its hidden tests when module m10 is built) | Hidden-test auto-checking for graded labs G1–G6 (decision D12): hidden tests per graded lab (private), a grader that reruns each submission in a fresh kernel, checks restart-and-run-all and scores the code criteria | Grader reproduces the rubric's auto-checked criteria on the PCA Lab 4B solution (full marks) and on the mutation-test variants (marks lost); runs 100 submissions in under 1 h on a laptop | B02 |
 | B20 | P2 | Openly licensed Thai text corpus for module m06 (decision D19): source, licence verification, CPU-precomputed embeddings, registry entry | Licence verified and recorded; embeddings reproducible from a script; lecturer approval | B03 |
 | B21 | **P0 — done 11 Nov 2026** | Move instructor material to the private repository (decision D1) and enable solution tests in its CI | Private CI runs the solution and mutation tests on every push | Lecturer creates the repository |
-| B22 | P1 | Lecture slide decks for every module (definition of done item 11): m01–m08 done 25 Nov 2026 (m04 and m07: two decks each); then each module as it is built | Deck matches the outline section for section; linked from outline and README; source in the private repository | — |
+| B22 | P1 | Lecture slide decks for every module (definition of done item 11): m01–m08 done 25 Nov 2026 (m04 and m07: two decks each), m09 done 2 Dec 2026; then each module as it is built | Deck matches the outline section for section; linked from outline and README; source in the private repository | — |
 | B18 | P3 | Bilingual glossary (EN–TH) and accessibility review | Glossary covers all assessed terms | B01 (Q-L1) |
 
 ---

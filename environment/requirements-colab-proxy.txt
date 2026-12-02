@@ -56,6 +56,8 @@ jupyter-core==5.9.1
     #   nbformat
 kiwisolver==1.5.1
     # via matplotlib
+llvmlite==0.44.0
+    # via numba
 matplotlib==3.10.9
     # via -r environment/requirements-colab-proxy.in
 matplotlib-inline==0.2.2
@@ -71,6 +73,8 @@ nbformat==5.11.1
 nest-asyncio2==1.7.4
     # via ipykernel
 networkx==3.7
+    # via -r environment/requirements-colab-proxy.in
+numba==0.61.2
     # via -r environment/requirements-colab-proxy.in
 numpy==2.2.6
     # via
@@ -119,6 +123,8 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.4
     # via stack-data
+pyarrow==18.1.0
+    # via -r environment/requirements-colab-proxy.in
 pygments==2.21.0
     # via
     #   ipython
