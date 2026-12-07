@@ -8,7 +8,7 @@
 
 | Material | Link |
 |---|---|
-| **Lecture slides** (21 slides, for projection; match the outline section for section) | [m03 lecture deck](https://claude.ai/artifact/BxkG7FfVYc5mUXFThddoEk) |
+| **Lecture slides** (20 slides, for projection; match the outline section for section) | [m03 lecture deck](https://claude.ai/artifact/BxkG7FfVYc5mUXFThddoEk) |
 | Lecture outline (2 h, with timings and worked examples) | [`lecture/outline.md`](lecture/outline.md) |
 | Lab 3 — Feature selection vs feature extraction (3 h guided run-through, then redone as homework; practice) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pasdptt/public_teaching_tools4DS/blob/main/modules/m03-selection-extraction/lab/lab3_selection_extraction.ipynb) [`lab/lab3_selection_extraction.ipynb`](lab/lab3_selection_extraction.ipynb) |
 | Problem set (independent work) | [`exercises/problem-set.md`](exercises/problem-set.md) |
@@ -46,7 +46,7 @@ By the end of this module a student can:
 
 ## Independent work (5 h per teaching week)
 
-Redo Lab 3 and submit it (1.5 h); [problem set](exercises/problem-set.md) core items (1 h); **project proposal M1** (2.5 h).
+Redo Lab 3 and submit it (2 h); [problem set](exercises/problem-set.md) core items (1.5 h); reading Strobl et al. (2007) with P8 (1.5 h).
 
 ## Datasets
 
@@ -65,7 +65,7 @@ Issue codes refer to the [evidence audit](../../docs/audit/01-evidence-audit.md)
 
 ## Assessment links
 
-Practice lab; **project M1 (proposal) due** this week.
+Practice lab.
 
 ## Production notes
 

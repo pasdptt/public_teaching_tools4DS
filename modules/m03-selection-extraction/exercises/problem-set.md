@@ -1,6 +1,6 @@
 # Problem set — module m03 (independent work, about 1 hour)
 
-This week's independent work is: **redo Lab 3 on your own and submit it in Teams** (about 1.5 hours), the **core** items below (P1–P5; about 1 hour) and the **project proposal M1** with your team (about 2.5 hours). Items marked *(optional)* are extra practice. Not graded; answers are discussed at the start of the next session. Items marked **[hand]** are the kind that appear on the paper midterm.
+This week's independent work is: **redo Lab 3 on your own and submit it in Teams** (about 2 hours), the **core** items below (P1–P5; about 1.5 hours) and the **reading** with P8 (about 1.5 hours). Items marked *(optional)* are extra practice. Not graded; answers are discussed at the start of the next session. Items marked **[hand]** are the kind that appear on the paper midterm.
 
 **P1 [hand] — Contrast.** Three points: $A = (0, 0)$, $B = (1, 0)$, $C = (0, 3)$. Compute the distances from $A$ to $B$ and $C$ and the relative contrast $(d_{\max} - d_{\min})/d_{\min}$. Without computing, would you expect the contrast of 3 random points in 1,000 dimensions to be larger or smaller? Why?
 
@@ -16,6 +16,4 @@ This week's independent work is: **redo Lab 3 on your own and submit it in Teams
 
 **P7 — Shallower trees** *(optional)*. Repeat Lab 3 Part 4 with `RandomForestClassifier(max_depth=3)`. How do the impurity importances and the test accuracy change? Explain.
 
-**P8 — Reading** *(optional)*. Read Strobl et al. (2007) ([references](../references.md)). In two sentences, explain why impurity importance favours variables with many split points.
-
-**P9 — Project proposal M1.** With your team, write the one-page proposal ([project brief](../../../course/project-brief.md)): question, dataset with verified licence and citation, unit of analysis (what "new data" is), intended methods, team roles, and one sentence on what would count as "the method helped". One member uploads it to the M1 assignment in Teams.
+**P8 — Reading.** Read Strobl et al. (2007) ([references](../references.md)). In two sentences, explain why impurity importance favours variables with many split points.
