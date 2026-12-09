@@ -1,8 +1,8 @@
 # Lecture outline — Feature selection vs feature extraction (module m03)
 
-**Slides:** [m03 lecture deck](https://claude.ai/artifact/BxkG7FfVYc5mUXFThddoEk) (21 slides, for projection). The deck and this outline match section for section; the slide numbers are given in each section heading. Change both together.
+**Slides:** [m03 lecture deck](https://claude.ai/artifact/BxkG7FfVYc5mUXFThddoEk) (20 slides, for projection). The deck and this outline match section for section; the slide numbers are given in each section heading. Change both together.
 
-**Length:** 2 hours, delivered in Thai with English slides and terms. **Lab:** [Lab 3](../lab/lab3_selection_extraction.ipynb) (3-hour guided run-through, then redone as homework; practice). **Project:** the proposal (M1) is due this week.
+**Length:** 2 hours, delivered in Thai with English slides and terms. **Lab:** [Lab 3](../lab/lab3_selection_extraction.ipynb) (3-hour guided run-through, then redone as homework; practice).
 
 Every number in this outline was produced by the Lab 3 code and is the same in both CI environments (see [`../EXECUTION-REPORT.md`](../EXECUTION-REPORT.md)). Reference keys such as [Str07] point to [`../references.md`](../references.md). The misconception checks (MC1–MC6) are in [`../exercises/misconception-checks.md`](../exercises/misconception-checks.md).
 
@@ -14,7 +14,7 @@ Every number in this outline was produced by the Lab 3 code and is the same in b
 | 0:55–1:05 | Break | |
 | 1:05–1:25 | §4 Is the selection stable? | Selection frequencies and Jaccard similarity across folds |
 | 1:25–1:50 | §5 Importance measures | Coefficients, impurity, permutation on held-out data |
-| 1:50–2:00 | §6 Lab 3 and the project proposal | What to do this week |
+| 1:50–2:00 | §6 Lab 3 and this week | What to do this week |
 
 ---
 
@@ -112,10 +112,8 @@ Fully grown trees memorise the training data, splitting many times on the contin
 
 > **MC5** (impurity importance) and **MC6** (importance on training data) here.
 
-## §6 Lab 3 and the project proposal (10 min) · slides 18–20 (slide 21: references)
+## §6 Lab 3 and this week (10 min) · slides 18–19 (slide 20: references)
 
 **Lab 3 (practice).** Five parts: distance contrast; selection vs extraction against a baseline; stability across folds; impurity vs permutation importance; the failure analysis of training-data importance. In the lab session we run through it together; each student then does it again on their own as homework and uploads it to the Lab 3 practice assignment in Teams.
 
-**Project proposal (M1) due this week:** one page with the question, the dataset with its verified licence and citation, the unit of analysis, the intended methods, team roles, and one sentence on what would count as "the method helped" ([project brief](../../../course/project-brief.md)); one member uploads it to the M1 assignment in Teams.
-
-**Independent work this week (5 h):** redo Lab 3 on your own and submit it (about 1.5 h); the core items of the [problem set](../exercises/problem-set.md) (about 1 h); write the project proposal M1 with your team (about 2.5 h).
+**Independent work this week (5 h):** redo Lab 3 on your own and submit it (about 2 h); the core items of the [problem set](../exercises/problem-set.md) (about 1.5 h); the reading [Str07] with problem set P8 (about 1.5 h).
