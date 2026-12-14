@@ -42,15 +42,14 @@ Full requirements: [project brief](project-brief.md).
 
 Both examinations are **in person, on paper**: closed book, with one A4 sheet of notes (both sides) and a calculator. No AI tools or internet. Papers are **bilingual**: Thai instructions with English technical terms. There are **no bonus points**, and papers are written fresh each term from a private item bank.
 
-### Midterm (20 points = 20%; covers teaching weeks 1–6 at most)
+### Midterm (20 points = 20%; 3 hours; 4 questions; covers teaching weeks 1–6 at most)
 
 | Item | Type | CLO | Points |
 |---|---|---|---|
-| 1 | Hand computation: summary statistics with a sentinel value; 2×2 covariance → eigenvalues, explained variance, PC1 | 1 | 5 |
-| 2 | Derivation: PCA variance maximisation, *or* the LDA Fisher criterion | 1 | 5 |
-| 3 | Code review: find and fix the leakage in a short printed excerpt | 2 | 4 |
-| 4 | Interpretation: scree and loadings output; selection vs extraction | 3 | 3 |
-| 5 | PCA vs ICA on a described mixing scenario | 1 | 3 |
+| 1 | Data audit and statistics refresher: missing-value codes (sentinels), which mean to use, `ddof` | 2 | 5 |
+| 2 | Evaluation and leakage: find and fix the leakage in a short printed program; compare a result with its baseline | 2, 3 | 5 |
+| 3 | Feature selection vs extraction: read results tables (accuracy against a baseline, selection stability, importance) | 3 | 5 |
+| 4 | PCA, LDA and ICA: a small hand computation (2×2) and interpretation | 1 | 5 |
 
 ### Final (35 points = 35%; cumulative: 11 points weeks 1–6, 24 points week 7 onwards)
 

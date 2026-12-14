@@ -128,7 +128,7 @@ Every week has 2 h of lecture, a 3 h lab and 5 h of independent work. The midter
 |---|---|---|---|
 | Practical work | 20% | 13 graded labs (L2–L14), best **10** count at 2% each; L1 is a pass/fail prerequisite | 2–6 |
 | Project | 25% | Teams of 2–3 (Q-A3); five milestones (§7.3) | 2, 3, 7 (+ one of 4/5/6) |
-| Midterm | 20% | **In person**, 2 h, closed book with one A4 double-sided sheet (current practice) and a calculator; covers teaching weeks 1–6 at most (decided 2 Dec 2026) | 1, 2, 3 |
+| Midterm | 20% | **In person**, 3 h, 4 questions (decided 14 Dec 2026), closed book with one A4 double-sided sheet (current practice) and a calculator; covers teaching weeks 1–6 at most (decided 2 Dec 2026) | 1, 2, 3 |
 | Final | 35% | **In person**, 3 h, closed book with one A4 double-sided sheet and a calculator; cumulative, about 30% pre-midterm and 70% post-midterm (current practice) | 1–7 |
 
 **No bonus points [R].** A2 found that a bonus could take the paper to 42 of 35 points.
@@ -137,15 +137,14 @@ Every week has 2 h of lecture, a 3 h lab and 5 h of independent work. The midter
 
 Each blueprint lists items as types and points, not as questions. A new paper is written each term from an item bank that is kept **outside** the public repository.
 
-**Midterm: 20 points**
+**Midterm: 20 points** (revised 14 Dec 2026: four questions, 3 hours, balanced across weeks 1–6, light on PCA algebra)
 
 | Item | Type | CLO | Cognitive level | Points |
 |---|---|---|---|---|
-| 1 | Hand computation: means and variance with sentinel handling; 2×2 covariance → eigenvalues, explained variance, first principal-component direction | 1 | Apply | 5 |
-| 2 | Derivation: PCA variance maximisation via a Lagrange multiplier, *or* the LDA Fisher criterion | 1 | Understand / Apply | 5 |
-| 3 | Code review: find and fix the leakage in a short pipeline excerpt (print-based, no computer) | 2 | Analyse | 4 |
-| 4 | Interpretation: scree plot and loadings output; selection vs extraction decision | 3 | Analyse / Evaluate | 3 |
-| 5 | PCA vs ICA on a described mixing scenario; identifiability | 1 | Understand | 3 |
+| 1 | Data audit and statistics refresher: sentinels, which mean, `ddof` | 2 | Apply | 5 |
+| 2 | Evaluation and leakage: code review of a printed program; baseline comparison | 2, 3 | Analyse | 5 |
+| 3 | Feature selection vs extraction: results tables (accuracy, stability, importance) | 3 | Analyse / Evaluate | 5 |
+| 4 | PCA, LDA and ICA: small 2×2 computation; parallel analysis; K − 1 directions; identifiability | 1 | Apply / Understand | 5 |
 
 **Final: 35 points** (11 pre-midterm = 31%, 24 post-midterm = 69%)
 
