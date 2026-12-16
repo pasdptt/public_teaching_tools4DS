@@ -28,7 +28,7 @@ By the end of this module a student can:
 
 ## Independent work (5 h per teaching week)
 
-Midterm revision (3 h); **project M2** data audit and baseline (2 h).
+Midterm revision (3 h); **project M1** proposal, due next week (2 h).
 
 ## Datasets
 
@@ -48,7 +48,7 @@ Issue codes refer to the [evidence audit](../../docs/audit/01-evidence-audit.md)
 
 ## Assessment links
 
-**Graded lab G3**; midterm items 2 and 5; **project M2 due** this week.
+**Graded lab G3**; midterm items 2 and 5; project M1 due next week (Wed 6 Jan).
 
 ## Production notes
 
