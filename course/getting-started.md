@@ -8,7 +8,7 @@ All labs run in **Google Colab** in your browser. You do not need to install any
 2. Check that you can sign in to **Google Colab** with a Google account.
 3. Open **[Lab 1](../modules/m01-workflow-refresher/)** in Colab and follow the run-through in the lab session. Then **do it again on your own as homework**, from a fresh copy, and upload it to the Lab 1 practice assignment in Teams. It is not graded, and it has exactly the format of the six graded labs.
 4. Read the [AI-use policy](ai-policy.md) and the [assessment](assessment.md) page.
-5. Start forming a **project team of 5–6** (at most 20 teams); the one-page proposal (M1) is due in week 3 ([project brief](project-brief.md)).
+5. Start forming a **project team of 5–6** (at most 20 teams); the one-page proposal (M1) is due in week 7, Wed 6 Jan ([project brief](project-brief.md)).
 
 ## Opening a lab
 

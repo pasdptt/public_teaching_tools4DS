@@ -30,7 +30,7 @@ The weights are unchanged from the TQF3: **practical work 20%, project 25%, midt
 
 | Milestone | Teaching week | Weight | Deliverable |
 |---|---|---|---|
-| M1 Proposal | 3 | 2% | One page: question, dataset with verified licence and citation, unit of analysis, intended methods, team roles |
+| M1 Proposal | 7 | 2% | One page: question, dataset with verified licence and citation, unit of analysis, intended methods, team roles |
 | M2 Data audit and baseline | 6 | 5% | Colab notebook: data audit (missingness, sentinels, leakage risks) and a baseline with a valid protocol and uncertainty |
 | M3 Method comparison | 10 | 6% | At least one dimension-reduction or feature method **and** at least one of network / smoothing / HPC / streaming, against the baseline, with failure analysis |
 | M4 Final repository and report | end of 12 | 8% | Reproducible notebooks and a report of 8 pages or fewer, with an AI-use appendix |
