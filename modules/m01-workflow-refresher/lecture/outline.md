@@ -40,7 +40,7 @@ Every number in this outline was produced by the Lab 1 code and is the same in b
 * Do not change the given cells or the self-check cells.
 * **Every lab week:** the lab session is a guided **run-through**; you then do the lab **again on your own as homework** and submit it in Teams. For graded labs, the homework is what is marked.
 * Lab 1 (this week) is **practice**, in exactly the format of the graded labs: use it to rehearse, including the Teams upload.
-* **Project:** teams of 5–6 form in weeks 1–2; the proposal (M1) is due in week 3.
+* **Project:** teams of 5–6 form in weeks 1–2; the proposal (M1) is due in week 7 (Wed 6 Jan).
 
 **AI policy** ([full text](../../../course/ai-policy.md)): AI tools are **allowed in labs and the project with disclosure** (the AI-use log at the end of every notebook), you must be able to explain any cell you submit, and examinations are without AI. Verification, not prompting, is the skill: "it looked right" is not verification.
 

@@ -12,14 +12,14 @@
 |---|---|---|---|---|---|---|---|
 | 1 | Wed 25 Nov 2026 | [m01-workflow-refresher](../modules/m01-workflow-refresher/) | Reproducible Colab workflow; statistical computing refresher; SQL | [Lab 1](../modules/m01-workflow-refresher/lab/lab1_workflow_refresher.ipynb) | practice (AI-audit task) | — | **Built** |
 | 2 | Wed 2 Dec | [m02-evaluation-leakage](../modules/m02-evaluation-leakage/) | Evaluation and leakage | [Lab 2](../modules/m02-evaluation-leakage/lab/lab2_evaluation_leakage.ipynb) | **G1** (AI-audit task) | — | **Built** |
-| 3 | Wed 9 Dec | [m03-selection-extraction](../modules/m03-selection-extraction/) | Feature selection vs feature extraction | [Lab 3](../modules/m03-selection-extraction/lab/lab3_selection_extraction.ipynb) | practice | **M1** proposal | **Built** |
+| 3 | Wed 9 Dec | [m03-selection-extraction](../modules/m03-selection-extraction/) | Feature selection vs feature extraction | [Lab 3](../modules/m03-selection-extraction/lab/lab3_selection_extraction.ipynb) | practice | — | **Built** |
 | 4 | Wed 16 Dec | [m04-pca](../modules/m04-pca/) | PCA I: theory | [Lab 4A](../modules/m04-pca/lab/lab4a_pca_theory.ipynb) | practice | — | **Pilot built** |
 | 5 | Wed 23 Dec | [m04-pca](../modules/m04-pca/) | PCA II: practice | [Lab 4B](../modules/m04-pca/lab/lab4b_pca_practice.ipynb) | **G2** | — | **Pilot built** |
-| 6 | Wed 30 Dec | [m05-lda-ica](../modules/m05-lda-ica/) | LDA and ICA | Lab 5 | **G3** | **M2** data audit and baseline | Planned |
-| 7 | Wed 6 Jan 2027 | [m06-nonlinear-representations](../modules/m06-nonlinear-representations/) | Nonlinear and learned representations (bounded) | Lab 6 | practice (AI-audit task) | — | Planned |
+| 6 | Wed 30 Dec | [m05-lda-ica](../modules/m05-lda-ica/) | LDA and ICA | Lab 5 | **G3** | — | Planned |
+| 7 | Wed 6 Jan 2027 | [m06-nonlinear-representations](../modules/m06-nonlinear-representations/) | Nonlinear and learned representations (bounded) | Lab 6 | practice (AI-audit task) | **M1** proposal | Planned |
 | — | **11–17 Jan 2027** | — | **Midterm examination**: covers weeks 1–6 (may be adjusted) | — | 20% | — | — |
 | 8 | Wed 20 Jan | [m07-networks](../modules/m07-networks/) | Network analysis I | Lab 7A | practice | — | Planned |
-| 9 | Wed 27 Jan | [m07-networks](../modules/m07-networks/) | Network analysis II | Lab 7B | **G4** | — | Planned |
+| 9 | Wed 27 Jan | [m07-networks](../modules/m07-networks/) | Network analysis II | Lab 7B | **G4** | **M2** data audit and baseline | Planned |
 | 10 | Wed 3 Feb | [m08-smoothing-temporal](../modules/m08-smoothing-temporal/) | Smoothing, aggregation and temporal evaluation | Lab 8 | **G5** (AI-audit task) | **M3** method comparison | Planned |
 | 11 | Wed 10 Feb | [m09-hpc-laptop](../modules/m09-hpc-laptop/) | High-performance computing on a laptop | Lab 9 | practice | — | Planned |
 | 12 | Wed 17 Feb | [m10-streaming](../modules/m10-streaming/) | Streaming algorithms | Lab 10 | **G6** | **M4** report and repository (end of week) | Planned |
@@ -50,4 +50,4 @@
 
 **Not in the university calendar:** national public holidays and any special closures between the New Year holidays. No Wednesday between 25 Nov and 10 Mar is a fixed-date national holiday, but the lecturer should check the government's announced special holidays (for example around 31 Dec–1 Jan) and Makha Bucha Day 2027. If a Wednesday is lost, use adjustment week A1 (Wed 24 Feb) and move the later weeks back by one.
 
-**Project milestone due dates** (end of the week named in the project brief, unless the lecturer sets otherwise in Teams): M1 week 3 (9 Dec); M2 week 6 (30 Dec); M3 week 10 (3 Feb); M4 end of week 12 (17 Feb); M5 presentations A2 (3 Mar).
+**Project milestone due dates** (end of the week named in the project brief, unless the lecturer sets otherwise in Teams): M1 week 7 (Wed 6 Jan; moved from week 3 on 16 Dec 2026); M2 week 9 (Wed 27 Jan; moved from week 6 on 16 Dec 2026); M3 week 10 (3 Feb); M4 end of week 12 (17 Feb); M5 presentations A2 (3 Mar).
