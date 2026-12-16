@@ -9,8 +9,8 @@
 | [`schedule.md`](schedule.md) | Students and staff | Week-by-week plan with links to every module, lab and deadline |
 | [`assessment.md`](assessment.md) | Students and staff | Weights, lab scoring, examination blueprints, project milestones |
 | [`rubrics.md`](rubrics.md) | Students and staff | Lab, project-report and presentation rubrics |
-| [`project-brief.md`](project-brief.md) | Students | Project requirements, milestones and deliverables |
-| [`project-proposal.md`](project-proposal.md) | Students | M1 proposal: dataset list with sources and licences, finding your own data, team set-up and roles, template and checklist |
+| [`project-brief.md`](project-brief.md) · [ภาษาไทย](project-brief.th.md) | Students | Project requirements, milestones and deliverables |
+| [`project-proposal.md`](project-proposal.md) · [ภาษาไทย](project-proposal.th.md) | Students | M1 proposal: dataset list with sources and licences, finding your own data, team set-up and roles, template and checklist |
 | [`ai-policy.md`](ai-policy.md) | Students and staff | What AI assistance is allowed where, and how to disclose it |
 | [`glossary.md`](glossary.md) | Students | English–Thai glossary of technical terms |
 

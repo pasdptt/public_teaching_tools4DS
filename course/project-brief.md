@@ -1,5 +1,7 @@
 # Project brief
 
+**ภาษาไทย:** [project-brief.th.md](project-brief.th.md)
+
 **Weight:** 25% · **Teams:** 5–6 students, at most 20 teams · **Workspace:** Google Colab, with the repository layout below.
 
 ## Goal
