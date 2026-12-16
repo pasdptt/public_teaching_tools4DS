@@ -76,7 +76,7 @@ By the end of the module, a student can:
 | 0:40–0:50 | Break | |
 | 0:50–1:20 | PCA for prediction: pipelines, nested CV, baselines; leakage magnitudes (unsupervised vs supervised steps) | O6 |
 | 1:20–1:45 | Visualisation vs prediction; a low-variance but discriminative direction (PCA vs LDA preview); outliers and robust PCA; compositional data | O7, O8 |
-| 1:45–2:00 | Misconception checks MC5–MC8; project link (milestone M2, see the schedule) | O5–O8 |
+| 1:45–2:00 | Misconception checks MC5–MC8; project link (milestone M1, see the schedule) | O5–O8 |
 
 | Time | Lab 4B activity | Objective |
 |---|---|---|
@@ -87,7 +87,7 @@ By the end of the module, a student can:
 | 2:10–2:40 | Part 4: variance is not relevance (T4, Q3) | O7 |
 | 2:40–3:00 | Part 5: one outlier (T5); failure analysis and interpretation (Q4); AI-use log | O8 |
 
-**Independent work (5 h):** problem set P5–P8 (2 h); project data audit for M2 (2 h); reading — Bro et al. (2008), sections on why naive cross-validation fails (1 h).
+**Independent work (5 h):** problem set P5–P8 (2 h); project: form your team and choose your data for M1 (2 h); reading — Bro et al. (2008), sections on why naive cross-validation fails (1 h).
 
 ## 4. Datasets (all openly licensed; no download needed for the labs)
 

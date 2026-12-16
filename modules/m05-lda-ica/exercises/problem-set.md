@@ -1,6 +1,6 @@
 # Problem set — module m05 (independent work)
 
-This week's independent work is: **do Lab 5 (graded lab G3) on your own and submit it in Teams** (about 2 hours), **midterm revision** (about 1.5 hours; the core items below, P1–P5, are midterm practice), and **project M2** with your team (about 1.5 hours). Items marked *(optional)* are extra practice. Not graded. Items marked **[hand]** are the kind that appear on the paper midterm.
+This week's independent work is: **do Lab 5 (graded lab G3) on your own and submit it in Teams** (about 2 hours), **midterm revision** (about 1.5 hours; the core items below, P1–P5, are midterm practice), and **project M1** with your team (about 1.5 hours). Items marked *(optional)* are extra practice. Not graded. Items marked **[hand]** are the kind that appear on the paper midterm.
 
 **P1 [hand] — A Fisher direction.** Two classes have means $\bar x_0 = (1, 2)$ and $\bar x_1 = (3, 3)$ and pooled within-class scatter $S_W = \begin{pmatrix}4 & 2\\ 2 & 3\end{pmatrix}$. Compute the direction $w \propto S_W^{-1}(\bar x_1 - \bar x_0)$ and normalise it. Interpret it: which variable separates the classes once the within-class correlation is taken into account?
 
@@ -18,4 +18,4 @@ This week's independent work is: **do Lab 5 (graded lab G3) on your own and subm
 
 **P8 — Reading** *(optional)*. Hyvärinen and Oja (2000), sections on non-Gaussianity and FastICA ([references](../references.md)).
 
-**P9 — Project M2.** With your team, write the data audit (missingness, sentinels, leakage risks) and a baseline with a valid protocol and uncertainty, in a Colab notebook ([project brief](../../../course/project-brief.md)). One member uploads it to the M2 assignment in Teams.
+**P9 — Project M1.** With your team, finish the one-page proposal and go through its checklist ([proposal page](../../../course/project-proposal.md)). Due next week, Wed 6 Jan; one member uploads it to the M1 assignment in Teams.

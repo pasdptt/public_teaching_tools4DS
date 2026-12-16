@@ -92,7 +92,7 @@ Shortest path to F: A → C → B → D → E → F, length 12.
 
 **Lab 7A (practice):** four parts: the directed flights graph; the undirected collapse; Dijkstra; the time conversion. Run through in the session; redo it as homework and upload it to the Lab 7A practice assignment in Teams.
 
-**Independent work this week (5 h):** redo Lab 7A (1.5 h); hand-Dijkstra exercises P1–P2 (2 h); project method work (1.5 h).
+**Independent work this week (5 h):** redo Lab 7A (1.5 h); hand-Dijkstra exercises P1–P2 (2 h); project M2 data audit and baseline (1.5 h).
 
 ---
 
@@ -167,4 +167,4 @@ On the full graph every hidden edge is still there, at distance 1, and every non
 
 **Graded lab G4 (Lab 7B).** Five parts: PageRank by power iteration; transitivity against the configuration-model null; Louvain communities against the null; link prediction with an edge split; the full-graph leak. In the session we run through the ideas on other examples; each student then does the lab **on their own as homework** and uploads the `.ipynb` to the G4 assignment in Teams. The homework is what is marked (3 + 1 points auto-checked, 2 + 2 points written answers).
 
-**Independent work this week (5 h):** Lab 7B and submit it (2 h); problem set P3–P7 (1 h); project method work (2 h).
+**Independent work this week (5 h):** Lab 7B and submit it (2 h); problem set P3–P7 (1 h); project M2 (data audit and baseline), due this week (2 h).

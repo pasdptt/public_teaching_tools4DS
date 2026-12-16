@@ -45,7 +45,7 @@ By the end of this module a student can:
 
 ## Independent work (5 h per teaching week)
 
-Week 1: redo Lab 7A (1.5 h); hand-Dijkstra exercises (2 h); project method work (1.5 h). Week 2: Lab 7B and submit it (2 h); problem set (1 h); project method work (2 h).
+Week 1: redo Lab 7A (1.5 h); hand-Dijkstra exercises (2 h); project M2 data audit and baseline (1.5 h). Week 2: Lab 7B and submit it (2 h); problem set (1 h); project M2, due this week (2 h).
 
 ## Datasets
 

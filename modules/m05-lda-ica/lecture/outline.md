@@ -14,7 +14,7 @@ Every number in this outline was produced by the Lab 5 code and is the same in b
 | 1:00–1:25 | §3 ICA: the model | Independent non-Gaussian sources; whitening; ambiguities; FastICA |
 | 1:25–1:40 | §4 Worked example: three signals | ICA recovers, PCA does not |
 | 1:40–1:50 | §5 When ICA fails: Gaussian sources | Identifiability |
-| 1:50–2:00 | §6 Graded lab G3, midterm, project M2 | This week's work |
+| 1:50–2:00 | §6 Graded lab G3, midterm, project M1 | This week's work |
 
 ---
 
@@ -100,10 +100,10 @@ FastICA may also warn that it did not converge. In real data, check the kurtosis
 
 > **MC5** (Gaussian sources) here.
 
-## §6 Graded lab G3, midterm, project M2 (10 min) · slides 20–21 (slide 22: references)
+## §6 Graded lab G3, midterm, project M1 (10 min) · slides 20–21 (slide 22: references)
 
 **Graded lab G3 (Lab 5).** Five parts: Fisher directions; LDA vs PCA features; LDA before the split; ICA vs PCA; the Gaussian failure. In the lab session we run through the ideas on other examples; each student then does the lab **on their own as homework** and uploads the `.ipynb` to the G3 assignment in Teams. The homework is what is marked (3 + 1 points auto-checked, 2 + 2 points written answers).
 
-**Midterm:** in person, on paper, covering teaching weeks 1–6 ([assessment](../../../course/assessment.md)). **Project M2** (data audit and baseline) is due this week ([project brief](../../../course/project-brief.md)).
+**Midterm:** in person, on paper, covering teaching weeks 1–6 ([assessment](../../../course/assessment.md)). **Project M1** (one-page proposal) is due next week, Wed 6 Jan ([proposal page](../../../course/project-proposal.md)). M2 (data audit and baseline) is due in week 9.
 
-**Independent work this week (5 h):** Lab 5 and submit it (about 2 h); midterm revision (about 1.5 h); project M2 with your team (about 1.5 h).
+**Independent work this week (5 h):** Lab 5 and submit it (about 2 h); midterm revision (about 1.5 h); project M1 proposal with your team (about 1.5 h).
