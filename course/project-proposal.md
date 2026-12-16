@@ -1,5 +1,7 @@
 # Project M1: proposal
 
+**ภาษาไทย:** [project-proposal.th.md](project-proposal.th.md)
+
 **Weight:** 2% · **Due:** week 7, Wed 6 Jan 2027 (time in the Teams assignment) · **Submit:** one member uploads the team's file to the **M1** assignment in Microsoft Teams.
 
 This page is the M1 announcement in full. The requirements come from the [project brief](project-brief.md); if the two ever disagree, the brief applies.
