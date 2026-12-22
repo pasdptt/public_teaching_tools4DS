@@ -8,7 +8,7 @@
 
 | Material | Link |
 |---|---|
-| **Lecture slides** (for projection; match the outline section for section) | [Part I deck](https://claude.ai/artifact/WxDVBgQq8MWqy5KgqmDZaD) (20 slides) · [Part II deck](https://claude.ai/artifact/4xDPSqiQSHpvtJR3Cq7vha) (20 slides) |
+| **Lecture slides** (for projection; match the outline section for section) | [Part I deck](https://claude.ai/artifact/WxDVBgQq8MWqy5KgqmDZaD) (20 slides) · [Part II deck](https://claude.ai/artifact/4xDPSqiQSHpvtJR3Cq7vha) (21 slides) |
 | Lecture outline (equations, assumptions, worked examples, misconception checks) | [`lecture/outline.md`](lecture/outline.md) |
 | Lab 4A — PCA I: from theory to code | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pasdptt/public_teaching_tools4DS/blob/main/modules/m04-pca/lab/lab4a_pca_theory.ipynb) [`lab/lab4a_pca_theory.ipynb`](lab/lab4a_pca_theory.ipynb) |
 | Lab 4B — PCA II: PCA in practice | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pasdptt/public_teaching_tools4DS/blob/main/modules/m04-pca/lab/lab4b_pca_practice.ipynb) [`lab/lab4b_pca_practice.ipynb`](lab/lab4b_pca_practice.ipynb) |
@@ -87,7 +87,7 @@ By the end of the module, a student can:
 | 2:10–2:40 | Part 4: variance is not relevance (T4, Q3) | O7 |
 | 2:40–3:00 | Part 5: one outlier (T5); failure analysis and interpretation (Q4); AI-use log | O8 |
 
-**Independent work (5 h):** problem set P5–P8 (2 h); project: form your team and choose your data for M1 (2 h); reading — Bro et al. (2008), sections on why naive cross-validation fails (1 h).
+**Independent work (5 h):** do Lab 4B (graded lab G2) on your own and submit it (2 h); problem set P5–P8 (1 h); project: form your team and choose your data for M1, due Wed 6 Jan (1.5 h); reading — Bro et al. (2008), sections on why naive cross-validation fails (0.5 h).
 
 ## 4. Datasets (all openly licensed; no download needed for the labs)
 

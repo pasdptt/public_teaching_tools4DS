@@ -1,6 +1,6 @@
 # Lecture outline — Principal Component Analysis (module m04)
 
-**Slides:** [Part I deck](https://claude.ai/artifact/WxDVBgQq8MWqy5KgqmDZaD) (20 slides) · [Part II deck](https://claude.ai/artifact/4xDPSqiQSHpvtJR3Cq7vha) (20 slides), for projection. Each deck matches its part of this outline section for section; the slide numbers are given in each section heading. Change both together.
+**Slides:** [Part I deck](https://claude.ai/artifact/WxDVBgQq8MWqy5KgqmDZaD) (20 slides) · [Part II deck](https://claude.ai/artifact/4xDPSqiQSHpvtJR3Cq7vha) (21 slides), for projection. Each deck matches its part of this outline section for section; the slide numbers are given in each section heading. Change both together.
 
 Every number in this outline was computed by code and is identical under both CI environments: pinned local and Colab-proxy (see [`../EXECUTION-REPORT.md`](../EXECUTION-REPORT.md)). Reference keys such as [JC16] point to [`../references.md`](../references.md).
 
@@ -151,7 +151,7 @@ These are MC1–MC4 in [`../exercises/misconception-checks.md`](../exercises/mis
 | 0:55–1:15 | §2.3 | Leakage from PCA |
 | 1:15–1:40 | §2.4 | Variance is not relevance; visualisation is not prediction |
 | 1:40–1:50 | §2.5–2.6 | Outliers; special data types |
-| 1:50–2:00 | Summary | Summary table; graded lab G2 |
+| 1:50–2:00 | Summary | Summary table; graded lab G2; this week and project M1 |
 
 ### 2.1 Choosing the number of components $k$: depends on the purpose · slides 3–6
 
@@ -252,7 +252,7 @@ These are MC5–MC8: choosing $k$ on the test set, "more variance means more pre
 
 ---
 
-### Summary table for students · Part II slide 18 (slide 19: graded lab G2; slide 20: references)
+### Summary table for students · Part II slide 18 (slide 19: graded lab G2; slide 20: this week and project M1; slide 21: references)
 
 | Concept | Key statement |
 |---|---|
