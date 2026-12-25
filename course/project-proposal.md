@@ -14,6 +14,8 @@ One page (PDF or Markdown) with the seven items in the [template](#one-page-temp
 
 You have two options.
 
+**One team per dataset.** No two teams may use the same dataset, whether it comes from the list or you find it yourselves. First come, first served: the team that registers a dataset first keeps it. Check that yours is still free before you start, and have a second choice ready.
+
 ### Option A: pick one from this list
 
 The list has 22 datasets. The first 12 were checked on 16 Dec 2026 and the last 10 on 23 Dec 2026:
@@ -109,6 +111,7 @@ Team: <team number or name>
 - [ ] A shared folder with the [M4 layout](project-brief.md#required-repository-layout-for-m4) started: `README.md`, `notebooks/`, `ai-use.md`
 
 **Data**
+- [ ] No other team has this dataset, and it is registered to our team
 - [ ] Source URL that opens without a login
 - [ ] Licence named and linked; citation with DOI or URL
 - [ ] One person has loaded it in a fresh Colab session and noted the row and column counts
@@ -133,6 +136,7 @@ Team: <team number or name>
 - [ ] สร้างโฟลเดอร์ร่วมตามโครงสร้าง M4 ไว้แล้ว: `README.md`, `notebooks/`, `ai-use.md`
 
 **ข้อมูล**
+- [ ] ไม่มีทีมอื่นใช้ชุดข้อมูลนี้ และลงทะเบียนชุดข้อมูลในชื่อทีมแล้ว
 - [ ] มี URL ของแหล่งข้อมูลที่เปิดได้โดยไม่ต้องล็อกอิน
 - [ ] ระบุสัญญาอนุญาต (licence) พร้อมลิงก์ และการอ้างอิงที่มี DOI หรือ URL
 - [ ] สมาชิกอย่างน้อยหนึ่งคนโหลดข้อมูลใน Colab session ใหม่ได้แล้ว และจดจำนวนแถวและคอลัมน์ไว้
